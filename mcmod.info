@@ -1,0 +1,16 @@
+[
+{
+  "modid": "pvphelper",
+  "name": "PvP Helper Mod",
+  "description": "Optimizes TCP_NODELAY packet flushing and displays live ping tick-offset and target hit-timing HUDs.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Player"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
